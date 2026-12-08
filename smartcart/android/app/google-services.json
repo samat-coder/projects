@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1098877784292",
+    "project_id": "ecomproject-6d914",
+    "storage_bucket": "ecomproject-6d914.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1098877784292:android:85b796a2541824f0489cf1",
+        "android_client_info": {
+          "package_name": "com.example.bookapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAreOWPQiKYwTSkHsM-y-MtheUjc6bOCZc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
