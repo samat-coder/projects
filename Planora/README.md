@@ -28,7 +28,7 @@ Visualizes completion rates, streak tracking, weekly activity breakdowns, task l
 ⏰ Reminders & Alarm Alerts
 Create tasks/events with priority (High/Medium/Low), repeat rules (Daily/Weekly/Monthly), custom pre-reminder offsets, local notifications (flutter_local_notifications), custom alarm sounds (audioplayers), and full-screen alarm alert view.
 
-💎 Planora Premium (In-App Purchases)
+💎 Planora Premium (In-App Purchases demo mode)
 Weekly and yearly subscription plans via in_app_purchase with a dedicated paywall screen and ad-free premium unlock.
 
 🎨 Dark Mode, Data Export & AdMob
