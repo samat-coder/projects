@@ -1,16 +1,22 @@
-# vibetalk
+📱 vibetalk – Flutter Firebase Chat Application
+ChatApp is a real-time messaging application built using Flutter and Firebase, offering smooth and secure user communication.
 
-A new Flutter project.
+🚀 Features
+🔐 Login & Signup
+Secure user authentication using Firebase Authentication.
 
-## Getting Started
+🧑‍💼 Profile Update
+Users can update their name and profile picture.
 
-This project is a starting point for a Flutter application.
+👥 Users List
+View all registered users to initiate a chat.
 
-A few resources to get you started if this is your first Flutter project:
+🔍 Search Users
+Search users by name for quick access.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+💬 Real-Time Chat
+One-to-one chat feature using Firebase Firestore with instant message delivery.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🛠️ Tech Stack
+Frontend: Flutter (Dart)
+Backend: Firebase Authentication & Firestore
